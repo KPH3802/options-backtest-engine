@@ -1,0 +1,22 @@
+# Database files
+*.db
+*.sqlite
+
+# Results and output files
+*.csv
+backtest_returns.csv
+options_backtest_results.txt
+options_phase3_results.txt
+options_phase4_results.txt
+
+# Raw data
+discount_options_data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Config with credentials
+config.py
